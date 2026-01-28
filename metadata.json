@@ -1,0 +1,5 @@
+{
+  "name": "ScholarLens",
+  "description": "Academic Resource Discovery & Knowledge Trend Intelligence Platform. Analyzes research papers and books to identify emerging knowledge trends and influential works using OpenAlex and Open Library APIs.",
+  "requestFramePermissions": []
+}
